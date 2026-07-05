@@ -1,0 +1,8 @@
+{
+  "clip_real_best": "ViT-B/32 'on a green square' vs 'on gray floor' Spearman +0.25 (6x6); naive 'on the green goal' gives -0.38 (sign flips with wording); ViT-L/14 no better",
+  "key_insight": "CLIP keys on VISIBLE GREEN, not the spatial 'agent ON green' relation. Reaching the goal occludes the green cell, so an occlusion-aware contrastive prompt yields a strong, correctly-signed signal (imagined-frame Spearman +0.55 at H=2).",
+  "probe_sweep": "imagined-frame CLIP score vs -dist (8x8, occlusion prompts): H=2 +0.55, H=5 ~0, H=8 -0.13 (decays as the imagined agent smears and drift accumulates).",
+  "wm": "RSSM deter=256 stoch=32, fg-weighted recon; agent smears in imagination (failure mode), goal rendered crisply.",
+  "horizon_finding": "Goal must be reachable within the imagination window: at H=12 the latent reward-head planner succeeds; the VLM-on-pixels planner still fails because the smeared imagined agent does not crisply occlude the goal, so CLIP cannot rank goal-reaching candidates.",
+  "headline": "WM-planning (latent reward head) >> random; WM-planning + VLM-on-decoded-frames ~ random. The decoder+CLIP pixel path is the bottleneck."
+}

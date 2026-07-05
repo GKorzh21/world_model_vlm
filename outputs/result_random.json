@@ -1,0 +1,8 @@
+{
+  "method": "random",
+  "episodes": 12,
+  "success_rate": 0.0,
+  "mean_return": 0.0,
+  "mean_steps": 64.0,
+  "successes": 0
+}

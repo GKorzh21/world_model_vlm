@@ -1,0 +1,8 @@
+{
+  "method": "wm_novlm",
+  "episodes": 12,
+  "success_rate": 0.5,
+  "mean_return": 0.26328124999999997,
+  "mean_steps": 48.833333333333336,
+  "successes": 6
+}

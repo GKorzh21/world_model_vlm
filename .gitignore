@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# large regenerable dataset (recreate with collect.py)
+data/*.npz
+# keep the trained checkpoint (small) so the demo runs out-of-the-box:
+# checkpoints/rssm.pt is intentionally tracked
